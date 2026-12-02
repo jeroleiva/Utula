@@ -1,6 +1,6 @@
 {
-  "version": "0.5.1",
-  "build_number": 9,
-  "apk_url": "https://github.com/jeroleiva/Utula/releases/download/v0.5.1/app-release.apk",
-  "notes": "Novedades: Corrección crítica en la restauración de copias de seguridad (resiliencia de datos) y mejora en la carga inicial de la tipografía. Actualización muy recomendada."
+  "version": "0.9.1",
+  "build_number": 10,
+  "apk_url": "https://github.com/jeroleiva/Utula/releases/download/v0.9.1/app-release.apk",
+  "notes": "Novedades: rediseño visual completo, arquitectura feature-first y nuevo onboarding de Google Drive con backup cifrado. Si no activás el backup, tus datos no se recuperan si perdés el teléfono. Actualización muy recomendada."
 }
