@@ -1,6 +1,6 @@
 {
-  "version": "0.9.1",
-  "build_number": 10,
-  "apk_url": "https://github.com/jeroleiva/Utula/releases/download/v0.9.1/app-release.apk",
-  "notes": "Novedades: rediseño visual completo, arquitectura feature-first y nuevo onboarding de Google Drive con backup cifrado. Si no activás el backup, tus datos no se recuperan si perdés el teléfono. Actualización muy recomendada."
+  "version": "0.10.0",
+  "build_number": 11,
+  "apk_url": "https://github.com/jeroleiva/Utula/releases/download/v0.10.0/app-release.apk",
+  "notes": "Novedades: IA con fallback multi‑proveedor (Gemini 3.8 Flash + alternativas gratuitas), rediseño del botón de Reportes Avanzados, mejoras de rendimiento y corrección de errores. Actualización recomendada."
 }
