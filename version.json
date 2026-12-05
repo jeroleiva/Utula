@@ -1,6 +1,6 @@
 {
-  "version": "0.10.0",
-  "build_number": 11,
-  "apk_url": "https://github.com/jeroleiva/Utula/releases/download/v0.10.0/app-release.apk",
-  "notes": "Novedades: IA con fallback multi‑proveedor (Gemini 3.8 Flash + alternativas gratuitas), rediseño del botón de Reportes Avanzados, mejoras de rendimiento y corrección de errores. Actualización recomendada."
+  "version": "0.11.0",
+  "build_number": 12,
+  "apk_url": "https://github.com/jeroleiva/Utula/releases/download/v0.11.0/app-release.apk",
+  "notes": "Novedades: modo navideño v2 con nieve 3D (parallax), aurora boreal, estrellas fugaces y guirnalda rediseñada. Mejoras visuales premium y optimización de rendimiento. Actualización recomendada."
 }
