@@ -1,6 +1,6 @@
 {
-  "version": "0.11.0",
-  "build_number": 12,
-  "apk_url": "https://github.com/jeroleiva/Utula/releases/download/v0.11.0/app-release.apk",
-  "notes": "Novedades: modo navideño v2 con nieve 3D (parallax), aurora boreal, estrellas fugaces y guirnalda rediseñada. Nuevo logo de la app. Respeta 'Reduce Motion' del sistema. Mejoras visuales premium y optimización de rendimiento. Actualización recomendada."
+  "version": "0.21.0",
+  "build_number": 13,
+  "apk_url": "https://github.com/jeroleiva/Utula/releases/download/v0.21.0/app-release.apk",
+  "notes": "Pre-lanzamiento pulido. Cache + skeleton de balance, chip de estado de backup, logout protegido con sync pendiente, token cacheado 45min, modal sheet cerrable por swipe, fade cruzado en balance hide/show, fix triple bug post-update, fix onboarding Drive repetido, fix bug logout y custom_categories, reorganización del Dashboard. Actualización recomendada."
 }
